@@ -107,5 +107,58 @@ This method returns the existing hashtags similar to the given query string. The
   id: String - Hashtag's ID from Instagram DB,
   name: String - name of hashtag (it's the hashtag itself),
   count: Number - number of posts containing this hashtag
-}, {...]
+}, {... ]
+```
+
+## Users
+
+### .info(username)
+
+* Parameters
+
+```
+username: String - Username of an existing user
+```
+
+* Returns
+
+This method returns information about an existing user by its username. The return object uses the following schema:
+
+```
+{
+  id: String - User's ID from Instagram DB,
+  username: String - User's username in Instagram,
+  name: String - User's real name,
+  bio: String - User's biography,
+  followers: Object - Has property 'count' that represents the number of followers the user has,
+  follows: Object - Has property 'count' that represents the number of users that this user follows,
+  image: String - URL for the user's profile image,
+  posts: Object - Has property 'count' that represents the number of posts the user has
+}
+```
+
+### .posts(username)
+
+* Parameters
+
+```
+username: String - Username of an existing user
+```
+
+* Returns
+
+This method returns every posts that the user has by its username. The return object uses the following schema:
+
+```
+[{
+  id: String - Post's ID from Instagram's DB,
+  caption: String - Post's current caption,
+  shortcode: String - Post's shortcode from Instagram's DB,
+  image: String - URL for the post's image,
+  dimensions: Object - Has properties 'height' and 'width' of the image,
+  likes: Object - Has property 'count' which represents how many likes the post has,
+  comments: Object - Has property 'count' which represents how many comments the post has,
+  owner: Object - Has property 'id' that identify the owner of the post,
+  timestamp: Number - Timestamp of when the post was created
+}, {... ]
 ```
