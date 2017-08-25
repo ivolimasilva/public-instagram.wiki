@@ -9,8 +9,8 @@
   * [.recent(hashtag, limit)](#recenthashtag-limit)
   * [.search(hashtag)](#searchhashtag)
 * Users
-  * .info(username)
-  * .posts(username)
+  * [.info(username)](#infousername)
+  * [.posts(username)](#postsusername)
 
 ## Media
 
