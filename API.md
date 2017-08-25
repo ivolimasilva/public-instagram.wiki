@@ -3,7 +3,7 @@
 ## Table of contents
 
 * Media
-  * [.get(shortcode)]()
+  * [.get(shortcode)](#getshortcode)
 * Tags
   * .info(hashtag)
   * .recent(hashtag)
