@@ -5,9 +5,9 @@
 * Media
   * [.get(shortcode)](#getshortcode)
 * Tags
-  * .info(hashtag)
-  * .recent(hashtag, limit)
-  * .search(hashtag)
+  * [.info(hashtag)](#infohashtag)
+  * [.recent(hashtag, limit)](#recenthashtag-limit)
+  * [.search(hashtag)](#searchhashtag)
 * Users
   * .info(username)
   * .posts(username)
