@@ -4,6 +4,7 @@
 
 * Media
   * [.get(shortcode)](#getshortcode)
+  * [.comments(shortcode, limit)](#commentsshortcode-limit)
 * Tags
   * [.info(hashtag)](#infohashtag)
   * [.recent(hashtag, limit)](#recenthashtag-limit)
@@ -40,6 +41,28 @@ This method returns information about a post (only image posts) from its shortco
   owner: Object - Has properties 'id' and 'username' that identify the owner of the post,
   timestamp: Number - Timestamp of when the post was created
 }
+```
+
+### .comments(shortcode, limit)
+
+* Parameters
+
+```
+shortcode: String - Post's shortcode from Instagram's DB
+limit: Number - Number of comments to return (the most recent ones)
+```
+
+* Returns
+
+This method returns a list of comments for a public post. The return object uses the following schema:
+
+```
+[{
+  id: String - Comment's ID from Instagram's DB,
+  text: String - Comment's content,
+  timestamp: Number - Timestamp of when the comment was created
+  owner: Object - Has properties 'id', 'username' and 'image' that identify the owner of the comment
+}, {... ]
 ```
 
 ## Tags
