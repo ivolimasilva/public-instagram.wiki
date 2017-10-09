@@ -11,7 +11,7 @@
   * [.search(hashtag)](#searchhashtag)
 * Users
   * [.info(username)](#infousername)
-  * [.posts(username)](#postsusername)
+  * [.posts(username, [limit])](#postsusername-limit)
 
 ## Media
 
@@ -160,17 +160,18 @@ This method returns information about an existing user by its username. The retu
 }
 ```
 
-### .posts(username)
+### .posts(username, [limit])
 
 * Parameters
 
 ```
 username: String - Username of an existing user
+limit: Number - Optional parameter limiting the length of the return array. If not present, the limit will be the sky. (not really, but it will fetch every post)
 ```
 
 * Returns
 
-This method returns every posts that the user has by its username. The return object uses the following schema:
+This method returns every or a limited number of posts that the user has by its username. The return object uses the following schema:
 
 ```
 [{
