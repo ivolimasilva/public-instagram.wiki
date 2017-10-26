@@ -13,6 +13,7 @@
 * Users
   * [.info(username)](#infousername)
   * [.posts(username, [limit])](#postsusername-limit)
+  * [.username(id)](#usernameid)
 
 ## Media
 
@@ -213,3 +214,15 @@ This method returns every or a limited number of posts that the user has by its 
   timestamp: Number - Timestamp of when the post was created
 }, {... ]
 ```
+
+### .username(id)
+
+* Parameters
+
+```
+id: Number - ID of an existing user
+```
+
+* Returns
+
+This method returns a string representing the username of the user. If the user is private, then this method will return `null`.
